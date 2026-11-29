@@ -2,7 +2,7 @@
   "mcpServers": {
     "halai": {
       "type": "http",
-      "url": "https://mcp.hallah.ai/mcp"
+      "url": "https://mcp.halaiapp.ai/mcp"
     }
   }
 }
